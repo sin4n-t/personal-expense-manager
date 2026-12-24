@@ -1,0 +1,2 @@
+-keep class com.expensemanager.data.db.entity.** { *; }
+-keepattributes *Annotation*
